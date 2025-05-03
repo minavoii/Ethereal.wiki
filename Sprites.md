@@ -1,4 +1,12 @@
-# Bulk replacing sprites
+## Importing 2D Textures
+
+As Aethermancer uses pixel art, this means you should import your textures with the following settings:
+
+-   Pixels Per Unity: `1`
+-   Mesh Type: `Full Rect`
+-   Filter Mode: `Point (no filter)`
+
+## Bulk replacing sprites
 
 You can easily overwrite many sprites by placing your images or asset bundles inside the `plugins\Ethereal\Sprites` directory.  
 You can also use the `Sprites` API to load them at runtime from any other path.
