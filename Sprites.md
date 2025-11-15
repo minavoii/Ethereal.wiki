@@ -19,7 +19,7 @@ Your directory or asset bundle should have the following folders inside:
 
 -   `Buffs`: this folder is also used for debuffs.
 
--   `Elements` uses the `_empty`, `_filled` and `_normal` suffixes for combat icons.
+-   `Elements` uses the `_empty` and `_filled` suffixes for combat icons.
 
 -   `Equipments` uses the `_rare` and `_epic` suffixes, with no suffix for the common item.
 
