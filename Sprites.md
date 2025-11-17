@@ -1,6 +1,6 @@
 ## Importing 2D Textures
 
-As Aethermancer uses pixel art, this means you should import your textures with the following settings:
+As Aethermancer uses pixel art, this means you should import your textures in the Unity Editor with the following settings:
 
 -   Pixels Per Unity: `1`
 -   Mesh Type: `Full Rect`
